@@ -5,7 +5,7 @@
 
 `@thisisitmeraj`
 
-*somewhere between intelligence and chaos.*
+*Adhula Onume Illa Keela potru.*
 
 **AI / SYSTEMS / DEVELOPMENT**
 
