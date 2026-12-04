@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# r a j &nbsp; k u m a r
+# R a j &nbsp; K u m a r
 
 `@thisisitmeraj`
 
