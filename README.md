@@ -38,6 +38,7 @@ Beyond code — cinema, music and everything in between.
 languages     / Python · Java · TypeScript · JavaScript
 frontend      / Angular · Next.js · HTML · CSS
 backend       / FastAPI · Node.js
+cloud         / Azure
 data          / SQL · SQLite · Machine Learning
 tools         / Git · GitHub · Docker
 ```
