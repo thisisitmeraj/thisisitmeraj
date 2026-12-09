@@ -1,61 +1,76 @@
+<p align="center"><img src="./assets/save-file.svg" width="100%" alt="Raj Kumar / thisisitmeraj.exe"></p>
 
-<div align="center">
+<table><tr><td width="65%">
 
-# R a j &nbsp; K u m a r
+### player profile // 007
 
-`@thisisitmeraj`
+`CLASS: ASPIRING AI SYSTEMS & CLOUD ENGINEER`
 
-*Adhula Onume Illa Keela potru.*
+Building agentic systems. Exploring infrastructure and software architecture.
 
-**AI / SYSTEMS / DEVELOPMENT**
+*somewhere between intelligence and chaos.*
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</td><td width="35%"><img src="./assets/chungking.jpg" width="220" alt="Chungking Express pixel art"></td></tr></table>
 
-</div>
+## 01 // main quests
 
-### 01 / about
+[![LifeOS — main quest](./assets/quest-lifeos.svg)](https://github.com/thisisitmeraj/LifeOS)
 
-Computer Science undergraduate pursuing AI/ML Honours.
+![GovBridge — main quest](./assets/quest-govbridge.svg)
 
-Building intelligent systems, exploring autonomous agents
-and learning how things work beneath the surface.
+<sub>GovBridge is in development; public repository link not verified.</sub>
 
-Beyond code — cinema, music and everything in between.
+## 02 // skill tree
 
-### 02 / selected works
+**CORE / languages**
 
-| Project | Description |
-| :--- | :--- |
-| [LifeOS](https://github.com/thisisitmeraj/LifeOS) | Local-first personal Agentic AI system |
-| [CityExplorer](https://github.com/thisisitmeraj/cityexplorer) | Geospatial exploration and API integration |
-| [Resonance](https://github.com/thisisitmeraj/final-music-streaming-app-resonance) | Music streaming application |
-| [Expense Tracker](https://github.com/thisisitmeraj/Expense-Tracker-full-stack-) | Full-stack expense management |
-| [Gym Progress](https://github.com/thisisitmeraj/gym-progress-tracker) | Fitness progress tracking |
+![CORE / languages](https://skillicons.dev/icons?i=py,java,js,ts,dart&theme=dark&perline=9)
 
-### 03 / technologies
+`SQL`
 
-```text
-languages     / Python · Java · TypeScript · JavaScript
-frontend      / Angular · Next.js · HTML · CSS
-backend       / FastAPI · Node.js
-cloud         / Azure
-data          / SQL · SQLite · Machine Learning
-tools         / Git · GitHub · Docker
-```
+**INFRA / cloud and tooling**
 
-### 04 / currently
+![INFRA / cloud and tooling](https://skillicons.dev/icons?i=azure,kubernetes,docker,git,github,powershell&theme=dark&perline=9)
 
-- Building LifeOS.
-- Exploring Agentic AI and multi-agent systems.
-- Learning system architecture.
-- Turning ideas into working software.
+**BUILD / applications and APIs**
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+![BUILD / applications and APIs](https://skillicons.dev/icons?i=angular,nextjs,react,fastapi,nodejs,spring,flutter,html,css&theme=dark&perline=9)
 
-<div align="center">
+`REST APIs · Pydantic`
 
-`BENGALURU, IN / STILL BUILDING`
+**INTELLIGENCE / data**
 
-*inspired by fallen angels, 1995.*
+![INTELLIGENCE / data](https://skillicons.dev/icons?i=mysql,sqlite,sklearn&theme=dark&perline=9)
 
-</div>
+`Pandas · NumPy · Jupyter · Streamlit`
+
+**QUALITY / testing**
+
+`pytest · Playwright · k6 · Lighthouse · Ruff`
+
+## 03 // activity map
+
+[![GitHub contribution calendar](https://ghchart.rshah.org/69a84f/thisisitmeraj)](https://github.com/thisisitmeraj?tab=overview)
+
+<sub>Public contribution activity · [Native GitHub calendar](https://github.com/thisisitmeraj?tab=overview)</sub>
+
+## 04 // achievement vault
+
+| Project medal | Project medal |
+| :---: | :---: |
+| [![Architect](./assets/LifeOS.svg)](https://github.com/thisisitmeraj/LifeOS) | [![Explorer](./assets/cityexplorer.svg)](https://github.com/thisisitmeraj/cityexplorer) |
+| [![Frequency](./assets/final-music-streaming-app-resonance.svg)](https://github.com/thisisitmeraj/final-music-streaming-app-resonance) | [![Builder](./assets/Expense-Tracker-full-stack-.svg)](https://github.com/thisisitmeraj/Expense-Tracker-full-stack-) |
+
+**Side quest:** [CineMatch](https://github.com/thisisitmeraj/movie-recommender) — hybrid recommender (fork).
+
+<sub>Custom project emblems, not official awards.</sub>
+
+## 05 // outside the machine
+
+| debugging at 3am | somewhere else |
+| :---: | :---: |
+| <img src="./assets/cat.png" width="340" alt="Cat selfie"> | <img src="./assets/space.png" width="340" alt="Figure on a red planet"> |
+
+<p align="center"><img src="./assets/localhost.png" width="70%" alt="There's no place like 127.0.0.1"></p>
+
+<p align="center"><code>GAME SAVED // TO BE CONTINUED_</code></p>
